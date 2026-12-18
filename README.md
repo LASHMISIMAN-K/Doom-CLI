@@ -67,8 +67,4 @@ doom --mode offline
 | `/init` | Create a `DOOM.md` project instructions file |
 | `/exit` / `/quit` / `/bye` | Exit Doom CLI |
 
-## Documentation
 
-- [instruction.md](instruction.md) — Build & setup instructions
-- [design.md](design.md) — Product & UX design
-- [architecture.md](architecture.md) — Technical architecture
